@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para mi Linlin</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <!-- ========================= -->
+        <!-- PANTALLA 1: BIENVENIDA -->
+        <!-- ========================= -->
+
+        <section id="inicio" class="pantalla inicio">
+
+            <div class="mensaje">
+
+                <p class="pequeno">
+                    Para la persona que más amo
+                </p>
+
+                <h1>
+                    Feliz mes, amor
+                </h1>
+
+                <p class="descripcion">
+                    Cada momento contigo hace que mi vida sea más bonita.
+                </p>
+
+            </div>
+
+
+            <div class="contador">
+
+                <h2>
+                    Juntos desde...
+                </h2>
+
+                <div class="tiempo">
+
+                    <div class="tiempo-caja">
+                        <span id="dias">0</span>
+                        <small>Días</small>
+                    </div>
+
+                    <div class="tiempo-caja">
+                        <span id="horas">0</span>
+                        <small>Horas</small>
+                    </div>
+
+                    <div class="tiempo-caja">
+                        <span id="minutos">0</span>
+                        <small>Minutos</small>
+                    </div>
+
+                    <div class="tiempo-caja">
+                        <span id="segundos">0</span>
+                        <small>Segundos</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="boton-continuar"
+                onclick="mostrarSeccion('recuerdos')"
+            >
+                Continuar 
+            </button>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- PANTALLA 2: RECUERDOS -->
+        <!-- ========================= -->
+
+        <section id="recuerdos" class="pantalla-oculta">
+
+            <p class="pequeno">
+                Nuestros momentos ❤️
+            </p>
+
+            <h2>
+                Recuerdos que guardo contigo
+            </h2>
+
+            <p class="descripcion">
+                Cada foto guarda un momento que quiero recordar por siempre.
+            </p>
+
+
+            <div class="galeria">
+
+                <img
+                    src="imagenes/foto1.png"
+                    alt="Nuestro recuerdo 1"
+                >
+
+                <img
+                    src="imagenes/foto2.jpeg"
+                    alt="Nuestro recuerdo 2"
+                >
+
+                <img
+                    src="imagenes/foto3.jpeg"
+                    alt="Nuestro recuerdo 3"
+                >
+
+                <img
+                    src="imagenes/foto4.jpeg"
+                    alt="Nuestro recuerdo 4"
+                >
+
+                <img
+                    src="imagenes/foto5.png"
+                    alt="Nuestro recuerdo 5"
+                >
+
+                <img
+                    src="imagenes/foto6.jpeg"
+                    alt="Nuestro recuerdo 6"
+                >
+
+            </div>
+
+
+            <div class="botones-navegacion">
+
+                <button
+                    class="boton-volver"
+                    onclick="mostrarSeccion('inicio')"
+                >
+                    ← Volver
+                </button>
+
+                <button
+                    class="boton-extra"
+                    onclick="mostrarSeccion('extranes')"
+                >
+                    Cuando me extrañes 
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- PANTALLA 3: CUANDO ME EXTRAÑES -->
+        <!-- ========================= -->
+
+        <section id="extranes" class="pantalla-oculta">
+
+            <p class="pequeno">
+                Para esos momentos en los que me extrañes 
+            </p>
+
+            <h2>
+                Cuando me extrañes...
+            </h2>
+
+            <p id="mensajeExtra" class="mensaje-extra">
+                Tengo algo para ti ❤️
+            </p>
+
+
+            <button
+                class="boton-extra"
+                onclick="mostrarMensaje()"
+            >
+                Abrir mensaje 💌
+            </button>
+
+
+            <button
+                class="boton-extra"
+                onclick="mostrarSeccion('carta')"
+            >
+                Tengo algo más para ti... 💗
+            </button>
+
+
+            <button
+                class="boton-volver"
+                onclick="mostrarSeccion('recuerdos')"
+            >
+                ← Volver
+            </button>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- PANTALLA 4: CARTA -->
+        <!-- ========================= -->
+
+        <<section id="carta" class="pantalla-oculta">
+
+    <p class="pequeno">
+        Para ti, amor 💗
+    </p>
+
+    <h2>
+        Una carta para ti
+    </h2>
+
+    <button
+        class="boton-abrir-carta"
+        onclick="abrirCarta()"
+    >
+        Abrir mi carta 💌
+    </button>
+
+    <div class="carta-contenedor">
+
+    <p class="carta-saludo">
+        Hola amor, feliz messssss mi linlinnnnn. 
+    </p>
+
+    <p class="carta-texto">
+        Me parece increíble como toda esta historia comenzó, entre tantas personas
+        en el mundo, nos encontramos tú y yo. No buscaba nada, pero desde que tú
+        llegaste lo encontré todo.
+    </p>
+
+    <p class="carta-texto">
+        Tenerte en mi vida es algo parecido a encontrar un tesoro que llevas
+        buscando años, que luego se vuelven décadas y muy pocas personas
+        lo encuentran, pero yo puedo decir que te encontré a ti.
+    </p>
+
+    <p class="carta-texto">
+        Gracias por estar a mi lado, por aguantar mis tonterías, por motivarme
+        a ser mejor cada día, a levantarme cuando siento que me caigo y que todo
+        el mundo se me viene encima.
+    </p>
+
+    <p class="carta-texto">
+        Gracias por ser mi novia, linlin. No sé qué haría sin ti, mi amor.
+        Gracias por llegar a alivianar mis días. Aunque mis días sean muy pesados,
+        sé que siempre te tendré a ti.
+    </p>
+
+    <p class="carta-texto">
+        Podré hablarte sobre todas las cosas que me pasan, chismear y saber de tus días.
+    </p>
+
+    <p class="carta-despedida">
+        Te amo con todo mi corazón. 
+    </p>
+
+    <p class="carta-despedida">
+        Siempre te amaré más que ayer y mucho menos que mañana. 
+    </p>
+
+</div>
+    </div>
+
+    <button
+        class="boton-volver"
+        onclick="mostrarSeccion('extranes')"
+    >
+        ← Volver
+    </button>
+
+</section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
